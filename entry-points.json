@@ -1,0 +1,10 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "entryPoints": [
+    {
+      "filePath": "AttendanceAutomation.xaml",
+      "uniqueId": "27df35f1-e34c-4c79-9a74-138a55266c62",
+      "type": "process"
+    }
+  ]
+}
